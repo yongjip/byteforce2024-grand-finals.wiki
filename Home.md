@@ -5,5 +5,5 @@
 [AngelHack Discord Channel](https://discord.com/channels/900076819091456000/1268059915868704869)
 
 **Example Solutions:**
-    - Implement dynamic space allocation based on real-time occupancy data and resident preferences.
-    - Create a platform for residents to book shared amenities and facilities in advance.
+- Implement dynamic space allocation based on real-time occupancy data and resident preferences.
+- Create a platform for residents to book shared amenities and facilities in advance.
